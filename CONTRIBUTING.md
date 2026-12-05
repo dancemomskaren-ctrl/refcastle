@@ -8,6 +8,8 @@ For a small fix, open a pull request with a clear before/after description. Disc
 
 Use Node.js 22 or newer. Run `npm ci`, then `npm run check`. Start the built app with `npm start`. The pinned Bun binary lives in `node_modules`; global Bun is optional. CI runs on Linux and macOS.
 
+For UI and discovery changes, follow the [contributor smoke-test matrix](docs/CONTRIBUTOR_SMOKE_TESTS.md). Record your results in the pull request, including any checks you could not run.
+
 Keep tests meaningful: verify cancellation, deduplication, source failure, model-output validation and credential boundaries. Model tests should mock provider requests. Never make a contributor's test suite spend real API credits.
 
 ## Preserve the experience
